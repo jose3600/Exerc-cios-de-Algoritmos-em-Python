@@ -1,0 +1,69 @@
+16. Em Python, uma matriz pode ser representada como:
+
+A) Uma lista simples
+B) Um dicionário
+C) Uma lista de listas ✔️
+D) Um conjunto (set)
+
+17. Para criar uma matriz 3x3 de zeros usando NumPy, o comando correto é:
+
+A) np.matrix(3,3)
+B) np.zeros((3,3)) ✔️
+C) np.empty([3,3])
+D) np.zeros[3,3]
+
+18. A função np.dot(A, B) executa:
+
+A) Soma elemento a elemento
+B) Multiplicação de matrizes
+C) Produto escalar ✔️
+D) Transposição
+
+19. O determinante de uma matriz é calculado com:
+
+A) np.linalg.det() ✔️
+B) np.det()
+C) np.matrix.det()
+D) np.linalg.solve()
+
+20. Para calcular a inversa de uma matriz com NumPy, usamos:
+
+A) np.inverse(A)
+B) np.linalg.inv(A) ✔️
+C) np.inv(A)
+D) np.linalg.inverse(A)
+
+21. Se o determinante de uma matriz é zero, isso significa:
+
+A) A matriz é invertível
+B) A matriz é ortogonal
+C) A matriz é singular (não tem inversa) ✔️
+D) A matriz é identidade
+
+22. O comando np.loadtxt('dados.csv', delimiter=',') serve para:
+
+A) Salvar um arquivo
+B) Ler dados numéricos de um arquivo CSV ✔️
+C) Ler arquivos só de texto com strings
+D) Carregar uma imagem
+
+23. O método np.savetxt('saida.csv', matriz, delimiter=',') faz:
+
+A) Carrega dados de um arquivo
+B) Mostra uma matriz na tela
+C) Salva uma matriz NumPy em um arquivo CSV ✔️
+D) Gera uma matriz de teste
+
+24. A operação A.T em NumPy representa:
+
+A) A inversa da matriz A
+B) A transposta da matriz A ✔️
+C) O determinante da matriz A
+D) A soma dos elementos de A
+
+25. A equação da regressão linear é:
+
+A) β = Xᵀ + Xy
+B) β = (Xᵀ X)⁻¹ Xᵀ y ✔️
+C) β = X⁻¹ yᵀ
+D) β = Xy + b
